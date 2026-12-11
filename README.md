@@ -50,8 +50,9 @@ it (`docs/checks.md`, C1–C9).
 
 ## Requirements
 
-- JDK 17, Gradle 8.1 (the wrapper), AGP 8.1.1, compileSdk/targetSdk 34, minSdk 26.
-- Plugin and library versions are in `gradle/libs.versions.toml`.
+- JDK 17, Gradle 7.5 (the wrapper), AGP 7.4.2, compileSdk/targetSdk 33, minSdk 26.
+- Plugin and library versions are in `gradle/libs.versions.toml`. Java source
+  level is 1.8 in all modules.
 - Library: `com.google.mediapipe:tasks-genai:0.10.21` — the newest version with
   Java 8 bytecode. From 0.10.22 the classes are Java 21 bytecode, and javac 17
   rejects them.
