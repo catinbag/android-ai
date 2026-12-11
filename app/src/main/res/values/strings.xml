@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">AndroidAi</string>
+    <string name="title">Пересказ описания фильма</string>
+    <string name="insert_radio_beacon">Радиомаяк</string>
+    <string name="insert_night_archive">Ночной архив</string>
+    <string name="hint_description">Описание фильма</string>
+    <string name="summarize">Пересказать</string>
+    <string name="status_preparing">Готовим модель…</string>
+    <string name="status_ready">Модель готова (%1$s с). Введите описание и нажмите «Пересказать».</string>
+    <string name="status_working">Пересказываю…</string>
+    <string name="status_done">Готово.</string>
+    <string name="error_empty_input">Введите описание фильма.</string>
+    <string name="error_unexpected">Непредвиденная ошибка при работе с моделью.</string>
+    <string name="answer_time">Время ответа: %1$s с</string>
 </resources>

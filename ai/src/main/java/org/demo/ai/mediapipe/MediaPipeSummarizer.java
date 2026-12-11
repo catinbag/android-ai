@@ -13,7 +13,7 @@ import org.demo.ai.core.summarize.SummaryResult;
  * Summarizer backed by MediaPipe LLM Inference and a local .task model file.
  * Holds one loaded model: create once and reuse. Calls must stay off the UI thread.
  */
-public final class MediaPipeSummarizer implements Summarizer {
+public final class MediaPipeSummarizer implements Summarizer, AutoCloseable {
 
     /** System line of the chat template: it fixes the language and the task. */
     private static final String SYSTEM_LINE =
