@@ -22,3 +22,4 @@ dependencyResolutionManagement {
 rootProject.name = "AndroidAi"
 include(":app")
 include(":core")
+include(":ai")
