@@ -1,5 +1,5 @@
 [versions]
-# Classroom environment of the lecture: AGP 8.1.1, JDK 17, Gradle 8.1, compileSdk 34.
+# Fixed build environment: AGP 8.1.1, JDK 17, Gradle 8.1, compileSdk 34.
 agp = "8.1.1"
 junit = "4.13.2"
 junitVersion = "1.1.5"
