@@ -19,7 +19,7 @@ public final class MediaPipeSummarizer implements Summarizer, AutoCloseable {
     private static final String SYSTEM_LINE =
             "Ты помощник, который кратко пересказывает описания фильмов по-русски.";
 
-    // Fixed generation settings: identical settings give comparable measurements (code brief requirement).
+    // Fixed generation settings: identical settings give comparable measurements.
     // maxTokens bounds input + output tokens together; the API has no separate output cap.
     private static final int MAX_TOKENS = 512;
 

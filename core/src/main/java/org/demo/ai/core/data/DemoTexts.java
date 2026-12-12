@@ -6,7 +6,7 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 
-/** Ready-made inputs for the lecture: two fictional plots from the code brief. */
+/** Two ready-made fictional plots shown on the screen. */
 public final class DemoTexts {
     public static final MovieDescription RADIO_BEACON = new MovieDescription(
             "Радиомаяк",
