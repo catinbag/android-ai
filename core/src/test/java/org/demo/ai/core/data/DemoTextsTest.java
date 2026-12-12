@@ -22,7 +22,7 @@ public class DemoTextsTest {
     }
 
     @Test
-    public void textsMatchTheCodeBrief() {
+    public void textsMatchTheSourceTexts() {
         assertEquals("После шторма радиомаяк на острове перестал работать. "
                         + "Техник Лена приезжает проверить повреждения. "
                         + "В машинном зале вода, и старый генератор не запускается. "
